@@ -1,0 +1,427 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.94,0:00:03.13,Default,,0,0,0,,> ♪ I USED TO GO
+Dialogue: 0,0:00:03.58,0:00:03.64,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.25,0:00:04.92,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.53,0:00:06.17,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.75,0:00:07.77,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.41,0:00:09.31,Default,,0,0,0,,MY GYM PARTNER IS A MONKEY ♪
+Dialogue: 0,0:00:10.01,0:00:10.49,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY! ♪
+Dialogue: 0,0:00:11.00,0:00:11.58,Default,,0,0,0,,>> ♪ MY GYM PARTNER
+Dialogue: 0,0:00:11.96,0:00:12.03,Default,,0,0,0,,IS A MONKEY ♪
+Dialogue: 0,0:00:12.72,0:00:13.10,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY! ♪
+Dialogue: 0,0:00:13.71,0:00:13.94,Default,,0,0,0,,>> ♪ BLUE SHARK, PORCUPINE
+Dialogue: 0,0:00:14.39,0:00:14.65,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.15,0:00:15.44,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.37,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.66,0:00:16.76,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.42,0:00:17.93,Default,,0,0,0,,>> WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.48,0:00:19.06,Default,,0,0,0,,>> OH, THAT'S OK, THEN.
+Dialogue: 0,0:00:19.56,0:00:19.98,Default,,0,0,0,,>> ♪ MY GYM PARTNER
+Dialogue: 0,0:00:20.36,0:00:20.42,Default,,0,0,0,,IS A MONKEY ♪
+Dialogue: 0,0:00:21.13,0:00:21.42,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY! ♪
+Dialogue: 0,0:00:21.93,0:00:22.54,Default,,0,0,0,,>> ♪ MY GYM PARTNER
+Dialogue: 0,0:00:22.92,0:00:22.98,Default,,0,0,0,,IS A MONKEY ♪
+Dialogue: 0,0:00:23.69,0:00:24.17,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY! ♪
+Dialogue: 0,0:00:24.68,0:00:25.26,Default,,0,0,0,,>> ♪ MY GYM PARTNER
+Dialogue: 0,0:00:25.64,0:00:25.74,Default,,0,0,0,,IS A MONKEY ♪
+Dialogue: 0,0:00:26.44,0:00:26.76,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY! ♪
+Dialogue: 0,0:00:27.49,0:00:31.07,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:31.68,0:00:31.74,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:32.35,0:00:36.23,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:40.76,0:00:42.49,Default,,0,0,0,,[BELL RINGS]
+Dialogue: 0,0:00:46.83,0:00:47.95,Default,,0,0,0,,>> 4 MORE BOOKS FOR MY REPORT.
+Dialogue: 0,0:00:48.56,0:00:49.55,Default,,0,0,0,,RESEARCH SURE IS HARD WORK,
+Dialogue: 0,0:00:50.25,0:00:50.92,Default,,0,0,0,,BUT WITH THIS MANY BOOKS, I'M A
+Dialogue: 0,0:00:51.60,0:00:53.36,Default,,0,0,0,,SHOO-IN FOR AN A-PLUS-PLUS-PLUS.
+Dialogue: 0,0:00:53.90,0:00:54.25,Default,,0,0,0,,>> WELL, YOU BETTER GET
+Dialogue: 0,0:00:54.67,0:00:54.99,Default,,0,0,0,,CRACKING, JAKE.
+Dialogue: 0,0:00:55.69,0:00:56.65,Default,,0,0,0,,YOUR REPORT WON'T WRITE ITSELF.
+Dialogue: 0,0:00:57.00,0:00:57.51,Default,,0,0,0,,>> OH, YEAH?
+Dialogue: 0,0:00:57.93,0:00:58.63,Default,,0,0,0,,HOW DO YOU KNOW?
+Dialogue: 0,0:00:59.04,0:00:59.94,Default,,0,0,0,,COME ON, REPORT.
+Dialogue: 0,0:01:00.36,0:01:01.19,Default,,0,0,0,,WRITE YOURSELF.
+Dialogue: 0,0:01:01.60,0:01:02.37,Default,,0,0,0,,WRITE YOURSELF.
+Dialogue: 0,0:01:02.79,0:01:03.78,Default,,0,0,0,,WRITE YOURSELF!
+Dialogue: 0,0:01:04.48,0:01:05.82,Default,,0,0,0,,>> I RECOMMEND ACTUALLY READING
+Dialogue: 0,0:01:06.24,0:01:07.14,Default,,0,0,0,,THE BOOK FIRST.
+Dialogue: 0,0:01:07.52,0:01:08.51,Default,,0,0,0,,THAT MAY HELP.
+Dialogue: 0,0:01:08.80,0:01:08.86,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:01:09.50,0:01:10.30,Default,,0,0,0,,THAT MAY HELP, ALL RIGHT--HELP
+Dialogue: 0,0:01:10.71,0:01:13.17,Default,,0,0,0,,ME FALL ASLEEP.
+Dialogue: 0,0:01:13.49,0:01:14.67,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:01:15.03,0:01:16.12,Default,,0,0,0,,OH, COME ON!
+Dialogue: 0,0:01:16.44,0:01:17.43,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:01:17.84,0:01:20.33,Default,,0,0,0,,GET OUT OF TOWN!
+Dialogue: 0,0:01:20.82,0:01:22.87,Default,,0,0,0,,HA HA HA! HA HA HA!
+Dialogue: 0,0:01:23.44,0:01:25.42,Default,,0,0,0,,YOU GOT TO BE KIDDING ME!
+Dialogue: 0,0:01:25.80,0:01:26.95,Default,,0,0,0,,OOH! OOH! OOH!
+Dialogue: 0,0:01:27.27,0:01:28.23,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:01:28.71,0:01:29.03,Default,,0,0,0,,>> WHAT'S SO FUNNY?
+Dialogue: 0,0:01:29.61,0:01:31.88,Default,,0,0,0,,>> THIS BOOK IS HILARIOUS!
+Dialogue: 0,0:01:32.26,0:01:33.00,Default,,0,0,0,,CHECK IT OUT.
+Dialogue: 0,0:01:33.60,0:01:34.34,Default,,0,0,0,,>> THIS LOOKS LIKE SOMEONE'S
+Dialogue: 0,0:01:34.59,0:01:35.29,Default,,0,0,0,,DIARY.
+Dialogue: 0,0:01:35.94,0:01:37.86,Default,,0,0,0,,"MY DEAREST "T," HOW I LONG TO
+Dialogue: 0,0:01:38.46,0:01:39.96,Default,,0,0,0,,HOLD YOU CLOSE AND FEEL YOUR
+Dialogue: 0,0:01:40.60,0:01:41.98,Default,,0,0,0,,GENTLE BREATH BLASTING THROUGH
+Dialogue: 0,0:01:42.59,0:01:43.84,Default,,0,0,0,,MY CREW CUT LIKE A THOUSAND
+Dialogue: 0,0:01:44.28,0:01:45.46,Default,,0,0,0,,SCREAMING GULLS."
+Dialogue: 0,0:01:45.94,0:01:46.74,Default,,0,0,0,,WHO WROTE THIS JUNK?
+Dialogue: 0,0:01:47.22,0:01:49.17,Default,,0,0,0,,>> OH, KEEP READING!
+Dialogue: 0,0:01:49.81,0:01:51.66,Default,,0,0,0,,>> "YOURS ALWAYS AND FOREVER,
+Dialogue: 0,0:01:52.14,0:01:53.77,Default,,0,0,0,,CYRUS Q. HORNBILL"?
+Dialogue: 0,0:01:54.32,0:01:56.11,Default,,0,0,0,,MR. HORNBILL IS IN LOVE?
+Dialogue: 0,0:01:56.59,0:01:58.38,Default,,0,0,0,,HA HA HA! HA HA HA!
+Dialogue: 0,0:01:58.95,0:01:59.43,Default,,0,0,0,,WHERE'D YOU GET THIS BOOK,
+Dialogue: 0,0:01:59.72,0:02:00.26,Default,,0,0,0,,ANYWAY?
+Dialogue: 0,0:02:00.90,0:02:01.44,Default,,0,0,0,,>> WELL, I WAS SITTING AROUND
+Dialogue: 0,0:02:01.93,0:02:02.73,Default,,0,0,0,,WITH NOTHING TO DO.
+Dialogue: 0,0:02:03.40,0:02:06.02,Default,,0,0,0,,SO TO PASS THE TIME, I GRABBED A
+Dialogue: 0,0:02:06.27,0:02:07.33,Default,,0,0,0,,BOOK.
+Dialogue: 0,0:02:08.03,0:02:09.02,Default,,0,0,0,,SO IT SOUNDS LIKE CUPID WHACKED
+Dialogue: 0,0:02:09.66,0:02:11.04,Default,,0,0,0,,MR. HORNBILL HARD WITH THE OLD
+Dialogue: 0,0:02:11.39,0:02:11.90,Default,,0,0,0,,LOVE STICK.
+Dialogue: 0,0:02:12.60,0:02:15.41,Default,,0,0,0,,"DUH, I'M CYRUS HORNBILL, AND I
+Dialogue: 0,0:02:15.77,0:02:17.02,Default,,0,0,0,,AM IN LOVE."
+Dialogue: 0,0:02:17.72,0:02:18.52,Default,,0,0,0,,>> JAKE SPIDER MONKEY, WHAT ARE
+Dialogue: 0,0:02:18.84,0:02:19.29,Default,,0,0,0,,YOU DOING?
+Dialogue: 0,0:02:19.99,0:02:20.05,Default,,0,0,0,,>> WE WERE JUST READING IN YOUR
+Dialogue: 0,0:02:20.75,0:02:22.51,Default,,0,0,0,,DIARY ABOUT HOW YOU'RE IN LOVE.
+Dialogue: 0,0:02:23.03,0:02:23.57,Default,,0,0,0,,>> AAH! GIVE ME THAT!
+Dialogue: 0,0:02:24.18,0:02:24.95,Default,,0,0,0,,TAKING ANOTHERS' PROPERTY IS
+Dialogue: 0,0:02:25.55,0:02:26.38,Default,,0,0,0,,AGAINST THE STUDENT CODE OF
+Dialogue: 0,0:02:26.67,0:02:26.96,Default,,0,0,0,,CONDUCT,
+Dialogue: 0,0:02:27.63,0:02:28.85,Default,,0,0,0,,BUT MORE IMPORTANT, EUGENIA MUST
+Dialogue: 0,0:02:29.45,0:02:30.79,Default,,0,0,0,,NEVER KNOW THAT I LOVE HER.
+Dialogue: 0,0:02:31.24,0:02:31.88,Default,,0,0,0,,>> WHO'S EUGENIA?
+Dialogue: 0,0:02:32.52,0:02:32.94,Default,,0,0,0,,I THOUGHT HE WAS IN LOVE WITH
+Dialogue: 0,0:02:33.42,0:02:34.44,Default,,0,0,0,,SOMEBODY NAMED "T."
+Dialogue: 0,0:02:34.73,0:02:34.95,Default,,0,0,0,,>> HMM.
+Dialogue: 0,0:02:35.65,0:02:37.02,Default,,0,0,0,,THE ONLY EUGENIA I KNOW IS MRS.
+Dialogue: 0,0:02:37.28,0:02:38.24,Default,,0,0,0,,TUSK.
+Dialogue: 0,0:02:38.75,0:02:40.09,Default,,0,0,0,,>> DON'T SAY ANYMORE!
+Dialogue: 0,0:02:40.54,0:02:40.89,Default,,0,0,0,,>> WELL, GEE, MR.
+Dialogue: 0,0:02:41.54,0:02:42.34,Default,,0,0,0,,HORNBILL, I'M NOT A GENIUS ON
+Dialogue: 0,0:02:42.97,0:02:43.74,Default,,0,0,0,,THIS KIND OF STUFF, BUT IF YOU
+Dialogue: 0,0:02:44.38,0:02:45.12,Default,,0,0,0,,REALLY LIKE HER, WHY DON'T YOU
+Dialogue: 0,0:02:45.72,0:02:46.49,Default,,0,0,0,,JUST TRY THE DIRECT APPROACH
+Dialogue: 0,0:02:46.94,0:02:47.45,Default,,0,0,0,,AND JUST TELL HER?
+Dialogue: 0,0:02:47.99,0:02:48.73,Default,,0,0,0,,>> MRS. TUSK IS MUCH TOO
+Dialogue: 0,0:02:49.43,0:02:50.23,Default,,0,0,0,,DELICATE AND LOVELY TO FALL FOR
+Dialogue: 0,0:02:50.77,0:02:52.46,Default,,0,0,0,,A COARSE BRUTE LIKE ME.
+Dialogue: 0,0:02:53.04,0:02:54.22,Default,,0,0,0,,>> OH, DON'T WORRY, MR. H.
+Dialogue: 0,0:02:54.87,0:02:56.69,Default,,0,0,0,,ADAM HERE IS REAL SMOOTH WITH
+Dialogue: 0,0:02:57.04,0:02:57.68,Default,,0,0,0,,THE CHICAS.
+Dialogue: 0,0:02:58.19,0:02:58.80,Default,,0,0,0,,HE'S REAL SMART, TOO.
+Dialogue: 0,0:02:59.28,0:02:59.54,Default,,0,0,0,,HE CAN HELP YOU OUT.
+Dialogue: 0,0:03:00.17,0:03:01.54,Default,,0,0,0,,>> OH, ADAM, DO YOU THINK YOU
+Dialogue: 0,0:03:01.80,0:03:02.03,Default,,0,0,0,,COULD?
+Dialogue: 0,0:03:02.70,0:03:03.44,Default,,0,0,0,,>> I'M SORRY, BUT I REALLY DON'T
+Dialogue: 0,0:03:04.07,0:03:05.73,Default,,0,0,0,,THINK I'M THE GUY FOR THE JOB.
+Dialogue: 0,0:03:06.12,0:03:06.95,Default,,0,0,0,,>> OH, FUNNY.
+Dialogue: 0,0:03:07.56,0:03:09.03,Default,,0,0,0,,THIS DETENTION SLIP SAYS YOU
+Dialogue: 0,0:03:09.25,0:03:09.89,Default,,0,0,0,,ARE.
+Dialogue: 0,0:03:10.24,0:03:11.01,Default,,0,0,0,,>> OH, MAN!
+Dialogue: 0,0:03:11.65,0:03:12.13,Default,,0,0,0,,>> MEET ME IN THE EAST PARKING
+Dialogue: 0,0:03:12.58,0:03:13.44,Default,,0,0,0,,LOT IN 10 MINUTES.
+Dialogue: 0,0:03:13.66,0:03:14.33,Default,,0,0,0,,OK.
+Dialogue: 0,0:03:14.75,0:03:15.68,Default,,0,0,0,,CARRY ON, BOYS.
+Dialogue: 0,0:03:16.19,0:03:17.85,Default,,0,0,0,,NOTHING UNUSUAL HERE.
+Dialogue: 0,0:03:18.23,0:03:18.49,Default,,0,0,0,,>> JEEZ, JAKE.
+Dialogue: 0,0:03:19.13,0:03:19.51,Default,,0,0,0,,THANKS FOR VOLUNTEERING ME FOR
+Dialogue: 0,0:03:20.22,0:03:21.63,Default,,0,0,0,,SOMETHING I KNOW NOTHING ABOUT.
+Dialogue: 0,0:03:22.23,0:03:23.13,Default,,0,0,0,,>> YOUR SUNNY DISPOSITION IS
+Dialogue: 0,0:03:23.51,0:03:24.09,Default,,0,0,0,,THANKS ENOUGH.
+Dialogue: 0,0:03:24.66,0:03:25.46,Default,,0,0,0,,>> WELL, LUCKILY I SEEM TO
+Dialogue: 0,0:03:26.10,0:03:26.71,Default,,0,0,0,,REMEMBER YOU BROUGHT ME A BOOK
+Dialogue: 0,0:03:27.31,0:03:28.37,Default,,0,0,0,,EARLIER ABOUT ANIMAL MATING
+Dialogue: 0,0:03:28.65,0:03:29.42,Default,,0,0,0,,RITUALS.
+Dialogue: 0,0:03:29.84,0:03:30.86,Default,,0,0,0,,AH, HERE IT IS.
+Dialogue: 0,0:03:31.50,0:03:32.36,Default,,0,0,0,,"THE COMPLETE GUIDE TO MATING
+Dialogue: 0,0:03:32.75,0:03:33.77,Default,,0,0,0,,WITH ANIMALS."
+Dialogue: 0,0:03:34.41,0:03:34.99,Default,,0,0,0,,I'M SURE THERE'S A LOT OF GOOD
+Dialogue: 0,0:03:35.59,0:03:37.64,Default,,0,0,0,,ADVICE IN HERE THAT'LL HELP.
+Dialogue: 0,0:03:37.96,0:03:39.72,Default,,0,0,0,,OH, GROSS!
+Dialogue: 0,0:03:40.36,0:03:41.61,Default,,0,0,0,,MR. HORNBILL, I'M HERE TO HELP
+Dialogue: 0,0:03:42.21,0:03:42.91,Default,,0,0,0,,YOU WITH YOUR MATING PROB--
+Dialogue: 0,0:03:43.43,0:03:44.29,Default,,0,0,0,,>> SHH! KEEP IT DOWN.
+Dialogue: 0,0:03:44.83,0:03:46.36,Default,,0,0,0,,EUGENIA MIGHT HEAR YOU.
+Dialogue: 0,0:03:46.65,0:03:46.81,Default,,0,0,0,,>> JEEZ.
+Dialogue: 0,0:03:47.36,0:03:48.03,Default,,0,0,0,,CALM DOWN, MR. HORNBILL.
+Dialogue: 0,0:03:48.73,0:03:50.20,Default,,0,0,0,,>> HEY, MON, WHAT YOU BE DOING?
+Dialogue: 0,0:03:50.62,0:03:51.71,Default,,0,0,0,,>> IT'S EUGENIA!
+Dialogue: 0,0:03:52.28,0:03:53.43,Default,,0,0,0,,>> MR. HORNBILL, IT'S NOT
+Dialogue: 0,0:03:53.72,0:03:54.23,Default,,0,0,0,,EUGENIA.
+Dialogue: 0,0:03:54.90,0:03:56.15,Default,,0,0,0,,IT'S JUST JAKE DRESSED LIKE HER.
+Dialogue: 0,0:03:56.82,0:03:57.68,Default,,0,0,0,,ACCORDING TO THIS BOOK WE FOUND,
+Dialogue: 0,0:03:58.39,0:03:58.84,Default,,0,0,0,,ONE OF THE THINGS THAT ATTRACTS
+Dialogue: 0,0:03:59.47,0:04:00.91,Default,,0,0,0,,THE FEMALE IS A MATING DANCE.
+Dialogue: 0,0:04:01.61,0:04:03.98,Default,,0,0,0,,JAKE IS GONNA BE OUR MRS. TUSK.
+Dialogue: 0,0:04:04.49,0:04:05.71,Default,,0,0,0,,>> OH, I CAN'T DANCE.
+Dialogue: 0,0:04:06.25,0:04:09.56,Default,,0,0,0,,I'M CLUMSY AS AN OTTER.
+Dialogue: 0,0:04:14.11,0:04:15.29,Default,,0,0,0,,>> AW, DANCING IS EASY.
+Dialogue: 0,0:04:15.68,0:04:18.56,Default,,0,0,0,,JUST WATCH ME.
+Dialogue: 0,0:04:19.10,0:04:20.06,Default,,0,0,0,,♪ RIGHT FOOT, LEFT FOOT
+Dialogue: 0,0:04:20.54,0:04:21.18,Default,,0,0,0,,SPINNER AND A SCOOT
+Dialogue: 0,0:04:21.69,0:04:22.20,Default,,0,0,0,,YOU KICK UP SOME DIRT
+Dialogue: 0,0:04:22.68,0:04:23.58,Default,,0,0,0,,AND DIG IN YOUR BOOT
+Dialogue: 0,0:04:24.12,0:04:26.81,Default,,0,0,0,,NOW EVERYBODY CHARGE! ♪
+Dialogue: 0,0:04:27.32,0:04:27.86,Default,,0,0,0,,>> I'M NOT DOING THAT.
+Dialogue: 0,0:04:28.34,0:04:30.96,Default,,0,0,0,,>> OH, COME ON, NOW!
+Dialogue: 0,0:04:31.50,0:04:32.43,Default,,0,0,0,,IT'S ALL THE RAGE ON THE
+Dialogue: 0,0:04:32.75,0:04:33.96,Default,,0,0,0,,SERENGETI.
+Dialogue: 0,0:04:34.32,0:04:34.99,Default,,0,0,0,,RIGHT FOOT.
+Dialogue: 0,0:04:35.37,0:04:35.82,Default,,0,0,0,,>> RIGHT FOOT.
+Dialogue: 0,0:04:36.17,0:04:37.03,Default,,0,0,0,,>> WHOO WEE!
+Dialogue: 0,0:04:37.58,0:04:38.57,Default,,0,0,0,,SOMEBODY OPEN A WINDOW.
+Dialogue: 0,0:04:39.18,0:04:40.46,Default,,0,0,0,,IT'S GETTING HOT UP IN HERE.
+Dialogue: 0,0:04:40.97,0:04:41.99,Default,,0,0,0,,>> SEE, MR. HORNBILL?
+Dialogue: 0,0:04:42.37,0:04:42.79,Default,,0,0,0,,IT'S WORKING.
+Dialogue: 0,0:04:43.27,0:04:44.68,Default,,0,0,0,,MRS. TUSK LIKES IT.
+Dialogue: 0,0:04:45.19,0:04:46.40,Default,,0,0,0,,>> WELL, SO SHE DOES.
+Dialogue: 0,0:04:46.79,0:04:47.21,Default,,0,0,0,,>> LEFT FOOT.
+Dialogue: 0,0:04:47.58,0:04:48.03,Default,,0,0,0,,>> LEFT FOOT.
+Dialogue: 0,0:04:48.51,0:04:49.12,Default,,0,0,0,,>> SPIN AROUND.
+Dialogue: 0,0:04:49.53,0:04:50.52,Default,,0,0,0,,>> SPIN AROUND.
+Dialogue: 0,0:04:50.85,0:04:51.36,Default,,0,0,0,,>> SCOOT.
+Dialogue: 0,0:04:51.68,0:04:51.94,Default,,0,0,0,,>> SCOOT.
+Dialogue: 0,0:04:52.57,0:04:54.75,Default,,0,0,0,,>> THEN KICK UP SOME DIRT AND
+Dialogue: 0,0:04:55.19,0:04:56.34,Default,,0,0,0,,DIG IN YOUR BOOT.
+Dialogue: 0,0:04:56.63,0:04:57.37,Default,,0,0,0,,>> AAH!
+Dialogue: 0,0:04:57.88,0:04:59.16,Default,,0,0,0,,OH, I'M SUCH A KLUTZ.
+Dialogue: 0,0:04:59.73,0:05:01.94,Default,,0,0,0,,>> WAIT. WE DIDN'T FINISH.
+Dialogue: 0,0:05:02.45,0:05:05.26,Default,,0,0,0,,NOW EVERYBODY CHARGE!
+Dialogue: 0,0:05:05.97,0:05:06.26,Default,,0,0,0,,>> DANCING DOESN'T WORK FOR MR.
+Dialogue: 0,0:05:06.96,0:05:08.30,Default,,0,0,0,,HORNBILL, BUT IT SURE WORKS FOR
+Dialogue: 0,0:05:08.56,0:05:09.14,Default,,0,0,0,,ADAM.
+Dialogue: 0,0:05:09.42,0:05:09.77,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:05:10.41,0:05:11.59,Default,,0,0,0,,>> YOU'RE SUCH A GOOD DANCER!
+Dialogue: 0,0:05:12.04,0:05:12.65,Default,,0,0,0,,>> DANCE WITH US!
+Dialogue: 0,0:05:13.22,0:05:14.09,Default,,0,0,0,,>> YIKES! LESSON IS OVER!
+Dialogue: 0,0:05:14.57,0:05:15.34,Default,,0,0,0,,>> ADAM, COME BACK!
+Dialogue: 0,0:05:15.75,0:05:17.70,Default,,0,0,0,,>> WE LOVE YOU!
+Dialogue: 0,0:05:18.05,0:05:19.78,Default,,0,0,0,,[HORN HONKS]
+Dialogue: 0,0:05:24.51,0:05:25.57,Default,,0,0,0,,>> I AM BUT A SPEED BUMP ON THE
+Dialogue: 0,0:05:26.14,0:05:28.70,Default,,0,0,0,,ROAD OF MRS. TUSK'S LIFE.
+Dialogue: 0,0:05:29.27,0:05:30.13,Default,,0,0,0,,>> DON'T GIVE UP YET, MR.
+Dialogue: 0,0:05:30.45,0:05:30.87,Default,,0,0,0,,HORNBILL.
+Dialogue: 0,0:05:31.51,0:05:32.44,Default,,0,0,0,,IN SOME SPECIES, THE MALE WILL
+Dialogue: 0,0:05:33.01,0:05:34.03,Default,,0,0,0,,GIVE THE FEMALE A PRESENT.
+Dialogue: 0,0:05:34.58,0:05:35.54,Default,,0,0,0,,>> THAT'S A GREAT IDEA!
+Dialogue: 0,0:05:36.24,0:05:36.66,Default,,0,0,0,,WHAT SORT OF PRESENTS DOES YOUR
+Dialogue: 0,0:05:37.20,0:05:37.71,Default,,0,0,0,,DAD GIVE YOU MOM, ADAM?
+Dialogue: 0,0:05:38.38,0:05:39.37,Default,,0,0,0,,>> WELL, IT'S USUALLY STUFF LIKE
+Dialogue: 0,0:05:39.82,0:05:40.97,Default,,0,0,0,,FLOWERS AND CANDY.
+Dialogue: 0,0:05:41.61,0:05:43.08,Default,,0,0,0,,>> WELL, THAT DOESN'T MAKE ANY
+Dialogue: 0,0:05:43.34,0:05:44.14,Default,,0,0,0,,SENSE.
+Dialogue: 0,0:05:44.58,0:05:45.16,Default,,0,0,0,,>> NO, IT DOESN'T,
+Dialogue: 0,0:05:45.86,0:05:49.82,Default,,0,0,0,,BUT I THINK I KNOW WHAT DOES.
+Dialogue: 0,0:05:50.11,0:05:50.72,Default,,0,0,0,,>> HUH?
+Dialogue: 0,0:05:51.11,0:05:52.20,Default,,0,0,0,,OH, LOOK HERE.
+Dialogue: 0,0:05:52.61,0:05:53.99,Default,,0,0,0,,HOW DELIGHTFUL.
+Dialogue: 0,0:05:54.30,0:05:56.70,Default,,0,0,0,,A PRESENT.
+Dialogue: 0,0:05:57.15,0:05:58.78,Default,,0,0,0,,OH, NO. NOT AGAIN.
+Dialogue: 0,0:05:59.00,0:06:01.40,Default,,0,0,0,,P.U.
+Dialogue: 0,0:06:01.69,0:06:02.20,Default,,0,0,0,,>> JEEZ.
+Dialogue: 0,0:06:02.71,0:06:03.54,Default,,0,0,0,,WHAT DID YOU GIVE HER?
+Dialogue: 0,0:06:03.96,0:06:04.85,Default,,0,0,0,,>> A RHINO PIE.
+Dialogue: 0,0:06:05.30,0:06:06.93,Default,,0,0,0,,I MADE IT MYSELF.
+Dialogue: 0,0:06:07.54,0:06:08.31,Default,,0,0,0,,SOME SPECIES ACCEPT IT AS A
+Dialogue: 0,0:06:08.91,0:06:10.96,Default,,0,0,0,,TOKEN OF LOVE AND AFFECTION.
+Dialogue: 0,0:06:11.47,0:06:12.04,Default,,0,0,0,,>> WELL, I GUESS MRS.
+Dialogue: 0,0:06:12.65,0:06:13.39,Default,,0,0,0,,TUSK JUST ISN'T THE ROMANTIC
+Dialogue: 0,0:06:13.64,0:06:13.86,Default,,0,0,0,,TYPE.
+Dialogue: 0,0:06:14.54,0:06:15.60,Default,,0,0,0,,>> MAYBE I SHOULD JUST ADMIT IT,
+Dialogue: 0,0:06:15.85,0:06:16.11,Default,,0,0,0,,BOYS.
+Dialogue: 0,0:06:16.74,0:06:21.06,Default,,0,0,0,,MRS. TUSK IS OUT OF MY LEAGUE.
+Dialogue: 0,0:06:22.31,0:06:23.78,Default,,0,0,0,,>> [SOBBING]
+Dialogue: 0,0:06:24.42,0:06:25.83,Default,,0,0,0,,>> MR. SPIDER MONKEY, ARE YOU
+Dialogue: 0,0:06:26.17,0:06:28.95,Default,,0,0,0,,CRYING, TOO?
+Dialogue: 0,0:06:29.53,0:06:31.96,Default,,0,0,0,,>> NO! IT'S MY ALLERGIES!
+Dialogue: 0,0:06:32.28,0:06:33.46,Default,,0,0,0,,>> POLLEN?
+Dialogue: 0,0:06:33.91,0:06:36.50,Default,,0,0,0,,>> NO. HEARTBREAK!
+Dialogue: 0,0:06:42.25,0:06:42.92,Default,,0,0,0,,>> UH, JAKE AND MR.
+Dialogue: 0,0:06:43.60,0:06:44.21,Default,,0,0,0,,HORNBILL ARE SAD BECAUSE WE
+Dialogue: 0,0:06:44.84,0:06:45.51,Default,,0,0,0,,CAN'T COME UP WITH ANY WAY FOR
+Dialogue: 0,0:06:46.06,0:06:46.57,Default,,0,0,0,,MR. HORNBILL TO LET MRS.
+Dialogue: 0,0:06:47.11,0:06:48.58,Default,,0,0,0,,TUSK KNOW HE LIKES HER.
+Dialogue: 0,0:06:48.94,0:06:49.36,Default,,0,0,0,,>> OH, YES.
+Dialogue: 0,0:06:49.83,0:06:50.50,Default,,0,0,0,,THAT OLD CONUNDRUM.
+Dialogue: 0,0:06:51.11,0:06:51.40,Default,,0,0,0,,PERSONALLY, I WOULD TRY THE
+Dialogue: 0,0:06:52.00,0:06:52.83,Default,,0,0,0,,DIRECT APPROACH, BUT FAILING
+Dialogue: 0,0:06:53.47,0:06:54.27,Default,,0,0,0,,THAT, MALES OF MY SPECIES HAVE
+Dialogue: 0,0:06:54.98,0:06:55.87,Default,,0,0,0,,BEEN KNOWN TO FIGHT ONE ANOTHER
+Dialogue: 0,0:06:56.48,0:06:58.08,Default,,0,0,0,,TO GAIN FAVOR WITH A FEMALE.
+Dialogue: 0,0:06:58.75,0:06:59.42,Default,,0,0,0,,>> YEAH, BUT THERE'S NOT ANOTHER
+Dialogue: 0,0:07:00.00,0:07:01.79,Default,,0,0,0,,ADULT RHINO IN THE SCHOOL!
+Dialogue: 0,0:07:02.39,0:07:03.41,Default,,0,0,0,,>> WHO SAYS HE HAS TO FIGHT
+Dialogue: 0,0:07:03.80,0:07:04.09,Default,,0,0,0,,ANOTHER RHINO?
+Dialogue: 0,0:07:04.60,0:07:05.69,Default,,0,0,0,,>> TRUE, MR. GORILLA.
+Dialogue: 0,0:07:06.39,0:07:07.38,Default,,0,0,0,,BUT WITH MY HEARTBROKEN SPIRIT,
+Dialogue: 0,0:07:08.05,0:07:09.55,Default,,0,0,0,,I'M AS SPINELESS AS A JELLYFISH.
+Dialogue: 0,0:07:10.19,0:07:10.77,Default,,0,0,0,,>> THEN WE GOT TO FIND SOMEONE
+Dialogue: 0,0:07:11.28,0:07:11.95,Default,,0,0,0,,WITH LESS SPINE THAN A
+Dialogue: 0,0:07:12.27,0:07:13.04,Default,,0,0,0,,JELLYFISH.
+Dialogue: 0,0:07:13.68,0:07:15.21,Default,,0,0,0,,>> NOW, EXPLAIN TO ME EXACTLY
+Dialogue: 0,0:07:15.92,0:07:17.01,Default,,0,0,0,,WHY IS IT THAT YOU BOYS NEED TO
+Dialogue: 0,0:07:17.61,0:07:19.50,Default,,0,0,0,,SEE ME WRESTLE MR. HORNBILL.
+Dialogue: 0,0:07:20.10,0:07:21.99,Default,,0,0,0,,>> UH, BECAUSE ADAM HERE IS
+Dialogue: 0,0:07:22.53,0:07:23.39,Default,,0,0,0,,THINKING OF JOING THE
+Dialogue: 0,0:07:24.04,0:07:24.68,Default,,0,0,0,,WRESTLING TEAM, AND THE LITTLE
+Dialogue: 0,0:07:25.28,0:07:25.70,Default,,0,0,0,,FELLA THOUGHT IF HE SAW YOU
+Dialogue: 0,0:07:26.40,0:07:27.36,Default,,0,0,0,,WRESTLE, IT MIGHT GIVE HIM SOME
+Dialogue: 0,0:07:27.71,0:07:28.41,Default,,0,0,0,,CONFIDENCE.
+Dialogue: 0,0:07:28.83,0:07:31.13,Default,,0,0,0,,>> FAIR ENOUGH.
+Dialogue: 0,0:07:31.77,0:07:32.63,Default,,0,0,0,,AND REMIND ME WHY IT IS WE'RE
+Dialogue: 0,0:07:33.21,0:07:35.29,Default,,0,0,0,,WRESTLING IN A LUNCHROOM.
+Dialogue: 0,0:07:35.83,0:07:38.29,Default,,0,0,0,,>> UH, BETTER LIGHTING.
+Dialogue: 0,0:07:38.65,0:07:42.45,Default,,0,0,0,,>> SO IT IS.
+Dialogue: 0,0:07:43.09,0:07:43.89,Default,,0,0,0,,>> THIS WRESTLING OUTFIT MAKES
+Dialogue: 0,0:07:44.37,0:07:45.65,Default,,0,0,0,,ME LOOK RIDICULOUS.
+Dialogue: 0,0:07:46.32,0:07:47.25,Default,,0,0,0,,IF EUGENIA SEES ME IN IT, SHE'LL
+Dialogue: 0,0:07:47.60,0:07:48.30,Default,,0,0,0,,THINK I'M--
+Dialogue: 0,0:07:48.59,0:07:48.94,Default,,0,0,0,,>> NUTS!
+Dialogue: 0,0:07:49.58,0:07:50.44,Default,,0,0,0,,GET YOUR RED-HOT, OVEN-ROASTED
+Dialogue: 0,0:07:50.70,0:07:51.72,Default,,0,0,0,,NUTS.
+Dialogue: 0,0:07:52.36,0:07:54.15,Default,,0,0,0,,>> GET YOURSELF TOGETHER, MAN!
+Dialogue: 0,0:07:54.69,0:07:55.23,Default,,0,0,0,,DO YOU WANT TO WIN MRS.
+Dialogue: 0,0:07:55.68,0:07:56.48,Default,,0,0,0,,TUSK OVER OR NOT?
+Dialogue: 0,0:07:56.87,0:07:58.05,Default,,0,0,0,,>> I, UH--YES.
+Dialogue: 0,0:07:58.66,0:08:00.00,Default,,0,0,0,,>> THEN GET IN THAT RING AND
+Dialogue: 0,0:08:00.38,0:08:03.26,Default,,0,0,0,,FIGHT FOR HER.
+Dialogue: 0,0:08:03.52,0:08:04.54,Default,,0,0,0,,>> OW!
+Dialogue: 0,0:08:05.05,0:08:06.07,Default,,0,0,0,,>> AW, COME ON, CYRUS.
+Dialogue: 0,0:08:06.65,0:08:07.32,Default,,0,0,0,,DON'T BE SUCH A SPINELESS
+Dialogue: 0,0:08:07.64,0:08:08.02,Default,,0,0,0,,JELLYFISH.
+Dialogue: 0,0:08:08.73,0:08:09.72,Default,,0,0,0,,>> WELL, I DON'T WANT TO FIGHT.
+Dialogue: 0,0:08:10.20,0:08:11.48,Default,,0,0,0,,ALL I WANT IS LOVE.
+Dialogue: 0,0:08:12.08,0:08:15.09,Default,,0,0,0,,>> OH, YOU WANT LOVE, CYRUS?
+Dialogue: 0,0:08:15.35,0:08:15.96,Default,,0,0,0,,>> OW!
+Dialogue: 0,0:08:16.46,0:08:16.94,Default,,0,0,0,,>> THERE'S SOME LOVE.
+Dialogue: 0,0:08:17.58,0:08:18.41,Default,,0,0,0,,>> YEAH! GIVE HIM LOVE, P.F.!
+Dialogue: 0,0:08:19.12,0:08:20.14,Default,,0,0,0,,>> KEEP YOUR EYES ON THE PRIZE,
+Dialogue: 0,0:08:20.52,0:08:21.22,Default,,0,0,0,,MR. HORNBILL.
+Dialogue: 0,0:08:21.77,0:08:22.12,Default,,0,0,0,,>> YOU HEARD HIM, CYRUS.
+Dialogue: 0,0:08:22.67,0:08:23.79,Default,,0,0,0,,MAKE ME EARN MY VICTORY.
+Dialogue: 0,0:08:24.20,0:08:24.55,Default,,0,0,0,,LOOK ALIVE, NOW.
+Dialogue: 0,0:08:24.97,0:08:25.48,Default,,0,0,0,,LOOK ALIVE, NOW.
+Dialogue: 0,0:08:26.05,0:08:26.75,Default,,0,0,0,,>> YOU GOT TO KEEP UP YOUR
+Dialogue: 0,0:08:27.14,0:08:28.45,Default,,0,0,0,,GUARD, MR. H.
+Dialogue: 0,0:08:28.74,0:08:29.06,Default,,0,0,0,,>> YEAH!
+Dialogue: 0,0:08:29.63,0:08:31.61,Default,,0,0,0,,FIGHT BACK, YOU JELLYFISH!
+Dialogue: 0,0:08:32.06,0:08:32.57,Default,,0,0,0,,>> COME ON, CYRUS.
+Dialogue: 0,0:08:33.09,0:08:33.41,Default,,0,0,0,,SHOW ME WHAT YOU GOT.
+Dialogue: 0,0:08:33.92,0:08:35.49,Default,,0,0,0,,SHOW ME WHAT YOU GOT.
+Dialogue: 0,0:08:35.87,0:08:37.18,Default,,0,0,0,,HAH! HOO! HAH!
+Dialogue: 0,0:08:37.43,0:08:38.07,Default,,0,0,0,,>> OW!
+Dialogue: 0,0:08:38.68,0:08:39.80,Default,,0,0,0,,>> HE'S DONE, ISN'T HE?
+Dialogue: 0,0:08:40.09,0:08:40.63,Default,,0,0,0,,>> YEP.
+Dialogue: 0,0:08:41.02,0:08:41.56,Default,,0,0,0,,>> OK, CYRUS.
+Dialogue: 0,0:08:42.07,0:08:42.45,Default,,0,0,0,,ENOUGH EMBARRASSMENT.
+Dialogue: 0,0:08:42.93,0:08:43.66,Default,,0,0,0,,LET'S CALL IT A DAY.
+Dialogue: 0,0:08:44.18,0:08:45.84,Default,,0,0,0,,>> OH, THANK YOU, P.F.
+Dialogue: 0,0:08:46.16,0:08:46.45,Default,,0,0,0,,>> PSYCH!
+Dialogue: 0,0:08:47.06,0:08:47.54,Default,,0,0,0,,WHO'S YOUR PRINCIPAL, CYRUS?
+Dialogue: 0,0:08:48.05,0:08:49.43,Default,,0,0,0,,WHO'S YOUR PRINCIPAL?
+Dialogue: 0,0:08:50.06,0:08:52.01,Default,,0,0,0,,THE WINNER AND STILL ALL-TIME
+Dialogue: 0,0:08:52.72,0:08:55.73,Default,,0,0,0,,UNDEFEATED WRESTLING CHAMPION--
+Dialogue: 0,0:08:55.94,0:08:56.52,Default,,0,0,0,,ME.
+Dialogue: 0,0:08:57.03,0:08:57.93,Default,,0,0,0,,>> LOVE IS DEAD! YEAH!
+Dialogue: 0,0:08:58.25,0:08:58.86,Default,,0,0,0,,WHOO HOO!
+Dialogue: 0,0:08:59.36,0:09:00.03,Default,,0,0,0,,>> WHAT JUST HAPPENED?
+Dialogue: 0,0:09:00.74,0:09:01.70,Default,,0,0,0,,>> A ONE-TON RHINO JUST GOT HIS
+Dialogue: 0,0:09:02.40,0:09:03.71,Default,,0,0,0,,BUTT KICKED BY AN 8-OUNCE FROG.
+Dialogue: 0,0:09:04.35,0:09:05.05,Default,,0,0,0,,WHERE WERE YOU FOR THE PAST 30
+Dialogue: 0,0:09:05.34,0:09:05.60,Default,,0,0,0,,SECONDS?
+Dialogue: 0,0:09:06.30,0:09:06.97,Default,,0,0,0,,>> LET'S GIVE THE BOOK ONE MORE
+Dialogue: 0,0:09:07.23,0:09:08.03,Default,,0,0,0,,LOOK.
+Dialogue: 0,0:09:08.35,0:09:08.96,Default,,0,0,0,,LET'S SEE.
+Dialogue: 0,0:09:09.27,0:09:10.17,Default,,0,0,0,,LET'S SEE.
+Dialogue: 0,0:09:10.39,0:09:10.65,Default,,0,0,0,,AHA!
+Dialogue: 0,0:09:11.29,0:09:12.25,Default,,0,0,0,,AS A LAST RESORT, IF THERE ARE
+Dialogue: 0,0:09:12.82,0:09:13.56,Default,,0,0,0,,NO OTHER OPTIONS, THERE IS
+Dialogue: 0,0:09:14.23,0:09:15.19,Default,,0,0,0,,ALWAYS THE TRIED-AND-TRUE METHOD
+Dialogue: 0,0:09:15.83,0:09:16.73,Default,,0,0,0,,OF PUTTING THE MALE AND FEMALE
+Dialogue: 0,0:09:17.23,0:09:18.25,Default,,0,0,0,,TOGETHER IN ISOLATION.
+Dialogue: 0,0:09:18.90,0:09:19.99,Default,,0,0,0,,INEVITABLY, SOMETHING IS BOUND
+Dialogue: 0,0:09:20.30,0:09:25.00,Default,,0,0,0,,TO HAPPEN.
+Dialogue: 0,0:09:25.67,0:09:28.42,Default,,0,0,0,,>> UH, SO, UH, DID YOU ENJOY THE
+Dialogue: 0,0:09:28.74,0:09:29.35,Default,,0,0,0,,WRESTLING?
+Dialogue: 0,0:09:29.99,0:09:31.78,Default,,0,0,0,,>> DID I ENJOY THE WRESTLING?
+Dialogue: 0,0:09:32.42,0:09:33.35,Default,,0,0,0,,WHY YOU ASKING ME IF I ENJOYED
+Dialogue: 0,0:09:33.73,0:09:34.21,Default,,0,0,0,,THE WRESTLING?
+Dialogue: 0,0:09:34.82,0:09:36.07,Default,,0,0,0,,WHAT COULD YOU POSSIBLY MEAN
+Dialogue: 0,0:09:36.42,0:09:38.72,Default,,0,0,0,,BY--OH, NO!
+Dialogue: 0,0:09:39.36,0:09:40.10,Default,,0,0,0,,DID I JUST WITNESS A PATHETIC
+Dialogue: 0,0:09:40.73,0:09:41.82,Default,,0,0,0,,ATTEMPT TO WOO ME BY DEFEATING
+Dialogue: 0,0:09:42.36,0:09:43.83,Default,,0,0,0,,THE SCHOOL'S ALPHA MALE?
+Dialogue: 0,0:09:44.38,0:09:48.47,Default,,0,0,0,,>> UH, ME--WITH THE--OH.
+Dialogue: 0,0:09:49.11,0:09:50.55,Default,,0,0,0,,>> WHY DOES THIS ALWAYS HAPPEN
+Dialogue: 0,0:09:50.80,0:09:51.41,Default,,0,0,0,,TO ME?
+Dialogue: 0,0:09:51.92,0:09:52.21,Default,,0,0,0,,SO WERE ALL THEM OTHER
+Dialogue: 0,0:09:52.91,0:09:54.13,Default,,0,0,0,,THINGS--THAT MATING DANCE, YOUR
+Dialogue: 0,0:09:54.67,0:09:55.79,Default,,0,0,0,,STINKY PRESENT--SIMILAR
+Dialogue: 0,0:09:56.11,0:09:57.26,Default,,0,0,0,,ATTEMPTS?
+Dialogue: 0,0:09:57.77,0:10:00.23,Default,,0,0,0,,>> UH, I'M AFRAID SO.
+Dialogue: 0,0:10:00.62,0:10:01.36,Default,,0,0,0,,>> [TRUMPETS]
+Dialogue: 0,0:10:01.86,0:10:02.82,Default,,0,0,0,,>> AAH! DON'T HURT ME!
+Dialogue: 0,0:10:03.21,0:10:03.56,Default,,0,0,0,,>> OH, PLEASE.
+Dialogue: 0,0:10:04.20,0:10:05.83,Default,,0,0,0,,ME NOT GONNA HURT YOU, CYRUS.
+Dialogue: 0,0:10:06.08,0:10:06.34,Default,,0,0,0,,LOOK.
+Dialogue: 0,0:10:07.04,0:10:08.03,Default,,0,0,0,,I APPRECIATE ALL THE EFFORT YOU
+Dialogue: 0,0:10:08.57,0:10:09.59,Default,,0,0,0,,WENT THROUGH, BUT IT WAS
+Dialogue: 0,0:10:09.95,0:10:11.26,Default,,0,0,0,,UNNECESSARY.
+Dialogue: 0,0:10:11.90,0:10:13.63,Default,,0,0,0,,WE ELEPHANTS PREFER THE DIRECT
+Dialogue: 0,0:10:13.95,0:10:14.85,Default,,0,0,0,,APPROACH.
+Dialogue: 0,0:10:15.16,0:10:17.97,Default,,0,0,0,,>> REALLY?
+Dialogue: 0,0:10:18.26,0:10:19.06,Default,,0,0,0,,[GULPS]
+Dialogue: 0,0:10:19.32,0:10:19.39,Default,,0,0,0,,WHEW!
+Dialogue: 0,0:10:19.99,0:10:20.31,Default,,0,0,0,,MRS. TUSK, WOULD YOU GO OUT
+Dialogue: 0,0:10:20.60,0:10:22.17,Default,,0,0,0,,WITH ME?
+Dialogue: 0,0:10:22.42,0:10:23.09,Default,,0,0,0,,>> NO.
+Dialogue: 0,0:10:23.60,0:10:26.45,Default,,0,0,0,,MY NAME IS MRS. TUSK.
+Dialogue: 0,0:10:26.80,0:10:27.41,Default,,0,0,0,,HEAR ME NOW.
+Dialogue: 0,0:10:27.72,0:10:28.74,Default,,0,0,0,,MRS., OK?
+Dialogue: 0,0:10:29.42,0:10:31.08,Default,,0,0,0,,I AM SPOKEN FOR, YOU CRAZY FOOL.
+Dialogue: 0,0:10:31.69,0:10:32.78,Default,,0,0,0,,>> WELL, IF YOU'RE MARRIED,
+Dialogue: 0,0:10:33.22,0:10:33.92,Default,,0,0,0,,WHERE'S YOUR RING?
+Dialogue: 0,0:10:34.63,0:10:35.56,Default,,0,0,0,,>> WHAT ARE YOU, A WISENHEIMER?
+Dialogue: 0,0:10:36.20,0:10:36.68,Default,,0,0,0,,THERE'S NO PLACE FOR A RING ON
+Dialogue: 0,0:10:37.28,0:10:39.93,Default,,0,0,0,,THESE FAT FINGERLESS MITTS.
+Dialogue: 0,0:10:40.22,0:10:40.64,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:10:41.21,0:10:42.04,Default,,0,0,0,,WHO COULD HAVE KNOWN MRS.
+Dialogue: 0,0:10:42.49,0:10:44.34,Default,,0,0,0,,TUSK WAS MARRIED?
+Dialogue: 0,0:10:44.64,0:10:44.99,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:10:45.53,0:10:46.59,Default,,0,0,0,,THAT SURE WAS A SHOCKER.
+Dialogue: 0,0:10:47.29,0:10:48.70,Default,,0,0,0,,>> WELL, I LEARNED AN IMPORTANT
+Dialogue: 0,0:10:49.21,0:10:49.91,Default,,0,0,0,,LESSON FROM THIS WHOLE
+Dialogue: 0,0:10:50.26,0:10:50.96,Default,,0,0,0,,EXPERIENCE.
+Dialogue: 0,0:10:51.38,0:10:51.86,Default,,0,0,0,,>> WHAT'S THAT?
+Dialogue: 0,0:10:52.50,0:10:53.65,Default,,0,0,0,,>> WHIPPED CREAM DOESN'T MAKE
+Dialogue: 0,0:10:54.26,0:10:58.14,Default,,0,0,0,,RHINO PIE TASTE ANY BETTER.
+Dialogue: 0,0:11:02.60,0:11:03.85,Default,,0,0,0,,>> ALL RIGHT, NOW.
+Dialogue: 0,0:11:04.14,0:11:04.20,Default,,0,0,0,,ACTION.
+Dialogue: 0,0:11:04.81,0:11:04.87,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:05.48,0:11:07.75,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:08.32,0:11:08.48,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:08.96,0:11:09.12,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:09.60,0:11:14.36,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:14.72,0:11:16.80,Default,,0,0,0,,AND...SCENE.
+Dialogue: 0,0:11:17.40,0:11:18.33,Default,,0,0,0,,OH, LANCE, I HAVE NEVER FELT
+Dialogue: 0,0:11:18.97,0:11:21.43,Default,,0,0,0,,THIS WAY ABOUT ANYONE BEFORE.
+Dialogue: 0,0:11:21.81,0:11:23.03,Default,,0,0,0,,KISS ME, FOOL.
+Dialogue: 0,0:11:23.38,0:11:24.63,Default,,0,0,0,,>> CUT! CUT!
+Dialogue: 0,0:11:25.27,0:11:26.58,Default,,0,0,0,,THAT WAS HORRIBLE, ESPECIALLY
+Dialogue: 0,0:11:26.93,0:11:27.89,Default,,0,0,0,,FOR THE FLY.
